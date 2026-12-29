@@ -1,0 +1,1 @@
+## This is the repo where we will learnig everything about ML and  DL from basics to whole life cycle
